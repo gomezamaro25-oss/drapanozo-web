@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dra. Panozo | Armonización Facial & Estética Dental · Santiago</title>
+  <meta name="description" content="Especialista en armonización facial, botox, ácido hialurónico y estética dental en Santiago, Chile. Resultados naturales y de alto nivel.">
+
+  <!-- Cormorant Garamond: ultra-luxury display — Playfair: elegant headings — Inter: clean body -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,300;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ── RESET ─────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --white:       #FFFFFF;
+      --off-white:   #FDFAF7;
+      --cream:       #F6F0E9;
+      --blush-light: #F1E2D8;
+      --blush:       #E0C8BB;
+      --rose:        #C4A492;
+      --rose-dark:   #9C7368;
+      --rose-deep:   #876057;
+      --gold:        #C9A96E;
+      --beige:       #D2C2B0;
+      --dark:        #1A1A1A;
+      --dark2:       #242220;
+      --mid:         #58524F;
+      --light:       #9C9794;
+      --border:      #EBE4DC;
+      --sh-sm: 0 2px 20px rgba(0,0,0,.05);
+      --sh-md: 0 10px 48px rgba(0,0,0,.09);
+      --sh-lg: 0 24px 72px rgba(0,0,0,.12);
+      --r: 18px;
+      --r-lg: 26px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      background: var(--off-white);
+      color: var(--dark);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ── UTILITY ───────────────────────────────────────────── */
+    .label {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+      color: var(--rose-dark);
+      margin-bottom: 14px;
+    }
+
+    .divider {
+      width: 40px; height: 1.5px;
+      background: linear-gradient(90deg, var(--rose), var(--beige));
+      border-radius: 2px;
+      margin: 0 auto 24px;
+    }
+
+    /* ── NAV ───────────────────────────────────────────────── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 24px 72px;
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(253,250,247,0);
+      backdrop-filter: blur(0px);
+      border-bottom: 1px solid transparent;
+      transition: all .5s cubic-bezier(.4,0,.2,1);
+    }
+    nav.scrolled {
+      padding: 16px 72px;
+      background: rgba(253,250,247,.94);
+      backdrop-filter: blur(28px);
+      border-bottom-color: var(--border);
+      box-shadow: 0 1px 32px rgba(0,0,0,.05);
+    }
+
+    /* ── Brand lockup: logo + divider + text ── */
+    .nav-logo {
+      display: flex; align-items: center; gap: 14px;
+      text-decoration: none;
+    }
+
+    .nav-logo img {
+      height: 48px;
+      width: auto;
+      max-width: 140px;
+      object-fit: contain;
+      display: block;
+      flex-shrink: 0;
+      transition: opacity .35s;
+    }
+    .nav-logo:hover img { opacity: .7; }
+
+    /* Divisor vertical entre logo e identificación */
+    .nav-logo-divider {
+      width: 1px; height: 34px;
+      background: var(--border);
+      flex-shrink: 0;
+      transition: opacity .35s;
+    }
+
+    /* Bloque de texto de la marca */
+    .nav-brand-text {
+      display: flex; flex-direction: column; gap: 3px;
+    }
+
+    .nav-logo-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 17px; font-weight: 400;
+      color: var(--dark); letter-spacing: .03em;
+      line-height: 1.1; display: block;
+    }
+
+    .nav-logo-sub {
+      font-family: 'Inter', sans-serif;
+      font-size: 8.5px; font-weight: 500;
+      letter-spacing: .22em; text-transform: uppercase;
+      color: var(--rose-dark); line-height: 1; display: block;
+    }
+
+    .nav-logo:hover .nav-logo-name { color: var(--rose-dark); }
+    .nav-logo:hover .nav-logo-name,
+    .nav-logo:hover .nav-logo-sub { transition: color .3s; }
+
+    .nav-links { display: flex; gap: 36px; list-style: none; align-items: center; }
+    .nav-links a {
+      text-decoration: none; font-size: 12px; font-weight: 500;
+      color: var(--mid); letter-spacing: .07em; text-transform: uppercase;
+      transition: color .3s; position: relative;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: -5px; left: 0; right: 0;
+      height: 1px; background: var(--rose-dark);
+      transform: scaleX(0); transform-origin: left; transition: transform .35s;
+    }
+    .nav-links a:hover { color: var(--rose-dark); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+
+    .nav-cta {
+      background: var(--dark) !important; color: var(--white) !important;
+      padding: 11px 24px !important; border-radius: 50px;
+      font-size: 11px !important; letter-spacing: .1em !important;
+      text-transform: uppercase !important; transition: all .3s !important;
+    }
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover { background: var(--rose-deep) !important; transform: translateY(-1px) !important; }
+
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .hamburger span { display: block; width: 22px; height: 1.5px; background: var(--dark); border-radius: 2px; transition: all .3s; }
+
+    /* ── BUTTONS ───────────────────────────────────────────── */
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 16px 36px; border-radius: 50px;
+      font-size: 11.5px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase;
+      text-decoration: none; border: none; cursor: pointer;
+      transition: all .35s cubic-bezier(.4,0,.2,1);
+    }
+    .btn-dark  { background: var(--dark); color: var(--white); }
+    .btn-dark:hover { background: var(--rose-deep); transform: translateY(-2px); box-shadow: 0 14px 32px rgba(135,96,87,.28); }
+    .btn-outline { background: transparent; color: var(--dark); border: 1px solid rgba(28,28,28,.35); }
+    .btn-outline:hover { background: var(--dark); color: var(--white); transform: translateY(-2px); }
+    .btn-white { background: var(--white); color: var(--rose-deep); font-weight: 600; }
+    .btn-white:hover { background: var(--dark); color: var(--white); transform: translateY(-2px); box-shadow: 0 14px 32px rgba(0,0,0,.18); }
+    .btn-ghost-white { background: transparent; color: var(--white); border: 1px solid rgba(255,255,255,.55); }
+    .btn-ghost-white:hover { background: rgba(255,255,255,.12); border-color: var(--white); transform: translateY(-2px); }
+
+    /* ── HERO ──────────────────────────────────────────────── */
+    #hero {
+      min-height: 100vh;
+      display: grid; grid-template-columns: 1fr 1fr;
+      align-items: center;
+      padding: 140px 72px 100px;
+      gap: 80px;
+      position: relative; overflow: hidden;
+      background: var(--off-white);
+    }
+
+    /* Soft ambient orbs */
+    #hero::before {
+      content: ''; position: absolute; top: -200px; right: -200px;
+      width: 700px; height: 700px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(240,226,216,.6) 0%, transparent 68%);
+      pointer-events: none;
+    }
+    #hero::after {
+      content: ''; position: absolute; bottom: -160px; left: -100px;
+      width: 480px; height: 480px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(210,194,176,.22) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* Large decorative letter in background */
+    .hero-deco-letter {
+      position: absolute; right: 52%; top: 50%; transform: translateY(-50%);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 480px; font-style: italic; font-weight: 300;
+      color: rgba(196,164,146,.07); line-height: 1;
+      pointer-events: none; user-select: none; z-index: 0;
+      white-space: nowrap;
+    }
+
+    .hero-content { position: relative; z-index: 1; }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 9px;
+      background: var(--blush-light); border: 1px solid var(--blush);
+      padding: 8px 18px; border-radius: 50px;
+      font-size: 10px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase;
+      color: var(--rose-dark); margin-bottom: 32px;
+    }
+    .badge-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--rose); animation: pulse 2.5s infinite; }
+    @keyframes pulse { 0%,100% { opacity:1; transform:scale(1); } 50% { opacity:.4; transform:scale(1.4); } }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(42px, 5vw, 70px);
+      font-weight: 400; line-height: 1.12;
+      margin-bottom: 22px; color: var(--dark);
+    }
+    /* The italic accent word uses Cormorant — more dramatic than Playfair italic */
+    .hero-title .accent {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic; font-weight: 400;
+      font-size: 1.12em;
+      color: var(--rose-dark);
+      display: block;
+    }
+
+    .hero-sub {
+      font-size: 15px; color: var(--mid); font-weight: 300;
+      max-width: 420px; margin-bottom: 42px; line-height: 1.9;
+    }
+    .hero-actions { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+
+    .hero-stats {
+      display: flex; gap: 44px;
+      margin-top: 60px; padding-top: 38px;
+      border-top: 1px solid var(--border);
+    }
+    .stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 40px; color: var(--dark); font-weight: 500;
+      display: block; line-height: 1;
+    }
+    .stat-lbl {
+      font-size: 10px; color: var(--light);
+      letter-spacing: .13em; text-transform: uppercase;
+      margin-top: 7px; display: block;
+    }
+
+    /* Hero image */
+    .hero-img-col { position: relative; z-index: 1; }
+
+    .hero-img-box {
+      height: 580px; border-radius: var(--r-lg);
+      background: linear-gradient(160deg, #F3E8DF 0%, #E3C9BA 40%, #CCA899 100%);
+      position: relative; overflow: hidden;
+      box-shadow: var(--sh-lg);
+    }
+    .hero-img-box > img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+    }
+
+    /* Elegant abstract shapes as placeholder (shown when no photo) */
+    .hero-img-art {
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .hero-img-art svg { opacity: .18; }
+
+    .hero-img-overlay {
+      position: absolute; bottom: 0; left: 0; right: 0; padding: 28px;
+      background: linear-gradient(to top, rgba(26,26,26,.5) 0%, transparent 100%);
+    }
+    .hero-img-card {
+      background: rgba(255,255,255,.96); backdrop-filter: blur(24px);
+      padding: 15px 22px; border-radius: 14px;
+      box-shadow: 0 8px 32px rgba(0,0,0,.13);
+    }
+    .hero-img-card strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--dark); letter-spacing: .02em; }
+    .hero-img-card span  { font-size: 11px; color: var(--light); letter-spacing: .04em; }
+
+    /* Floating card (animated) */
+    .float-card {
+      position: absolute; top: 48px; left: -48px;
+      background: var(--white); padding: 15px 22px; border-radius: 14px;
+      box-shadow: var(--sh-md);
+      display: flex; align-items: center; gap: 14px;
+      animation: floatY 4.5s ease-in-out infinite;
+      border: 1px solid var(--border);
+    }
+    @keyframes floatY { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+
+    .float-icon {
+      width: 42px; height: 42px; background: var(--blush-light);
+      border-radius: 12px; display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .float-icon svg { width: 20px; height: 20px; stroke: var(--rose-dark); }
+    .float-card b { display: block; font-size: 13px; font-weight: 600; color: var(--dark); }
+    .float-card small { font-size: 11px; color: var(--light); }
+
+    /* Second floating card — bottom right */
+    .float-card-2 {
+      position: absolute; bottom: 100px; right: -24px;
+      background: var(--dark); padding: 14px 20px; border-radius: 14px;
+      box-shadow: 0 12px 36px rgba(0,0,0,.2);
+      display: flex; align-items: center; gap: 12px;
+      animation: floatY 5s ease-in-out infinite .8s;
+    }
+    .float-card-2 span { font-size: 12px; color: rgba(255,255,255,.7); letter-spacing: .05em; }
+    .float-card-2 b { display: block; font-size: 14px; color: var(--white); font-weight: 500; }
+    .fc2-dot { width: 8px; height: 8px; background: #4CAF50; border-radius: 50%; flex-shrink: 0; }
+
+    /* ── BRAND STRIP ───────────────────────────────────────── */
+    #brand-strip {
+      background: var(--dark2);
+      padding: 18px 72px;
+      overflow: hidden;
+    }
+    .strip-inner {
+      display: flex; align-items: center; justify-content: center;
+      gap: 0; flex-wrap: nowrap;
+    }
+    .strip-item {
+      display: flex; align-items: center; gap: 28px;
+      white-space: nowrap;
+    }
+    .strip-item span {
+      font-size: 10.5px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase;
+      color: rgba(255,255,255,.45);
+    }
+    .strip-sep {
+      width: 1px; height: 16px; background: rgba(255,255,255,.15);
+      margin: 0 28px; flex-shrink: 0;
+    }
+
+    /* ── SECTIONS BASE ─────────────────────────────────────── */
+    section { padding: 108px 72px; }
+
+    .sec-header { text-align: center; max-width: 560px; margin: 0 auto 76px; }
+    .sec-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(30px,3.6vw,46px);
+      font-weight: 400; line-height: 1.2;
+      margin-bottom: 16px; color: var(--dark);
+    }
+    .sec-title em {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic; font-size: 1.1em;
+      color: var(--rose-dark);
+    }
+    .sec-desc { font-size: 14.5px; color: var(--mid); font-weight: 300; line-height: 1.9; }
+
+    /* ── SERVICES ──────────────────────────────────────────── */
+    #servicios { background: var(--cream); }
+
+    .services-grid {
+      display: grid; grid-template-columns: repeat(4,1fr); gap: 20px;
+      max-width: 1200px; margin: 0 auto;
+    }
+    .service-card {
+      background: var(--white); border-radius: var(--r);
+      padding: 54px 36px 46px; border: 1px solid var(--border);
+      position: relative; overflow: hidden;
+      transition: all .45s cubic-bezier(.4,0,.2,1); cursor: default;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.9);
+    }
+    /* Italic number watermark */
+    .service-card::before {
+      content: attr(data-num);
+      position: absolute; top: 18px; right: 22px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 84px; font-style: italic; font-weight: 300;
+      letter-spacing: -.03em;
+      color: rgba(196,164,146,.08);
+      line-height: 1; pointer-events: none; transition: color .45s;
+    }
+    /* Bottom accent line */
+    .service-card::after {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--rose), var(--beige));
+      transform: scaleX(0); transform-origin: left;
+      transition: transform .5s cubic-bezier(.4,0,.2,1);
+    }
+    .service-card:hover { transform: translateY(-10px); box-shadow: var(--sh-md); border-color: var(--blush); }
+    .service-card:hover::after { transform: scaleX(1); }
+    .service-card:hover::before { color: rgba(196,164,146,.16); }
+
+    .svc-icon-wrap {
+      width: 50px; height: 50px; background: var(--blush-light);
+      border-radius: 13px; display: flex; align-items: center; justify-content: center;
+      margin-bottom: 30px; transition: all .35s;
+    }
+    .service-card:hover .svc-icon-wrap { background: var(--rose); }
+    .service-card:hover .svc-icon-wrap svg { stroke: white; }
+    .svc-icon-wrap svg { width: 22px; height: 22px; stroke: var(--rose-dark); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke .35s; }
+
+    /* ── Service typography ─────────── */
+    .svc-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 19.5px;
+      font-weight: 400;
+      color: var(--dark);
+      line-height: 1.2;
+      letter-spacing: .012em;
+      margin-bottom: 0;
+      padding-bottom: 18px;
+      position: relative;
+    }
+    /* Thin animated separator under title */
+    .svc-name::after {
+      content: '';
+      display: block;
+      width: 26px; height: 1px;
+      background: linear-gradient(90deg, var(--rose), rgba(196,164,146,0));
+      margin-top: 16px;
+      transition: width .45s cubic-bezier(.4,0,.2,1);
+    }
+    .service-card:hover .svc-name::after { width: 46px; }
+
+    .svc-desc {
+      font-size: 13.5px;
+      color: var(--mid);
+      font-weight: 300;
+      line-height: 1.88;
+      letter-spacing: .012em;
+      margin-top: 2px;
+    }
+    .svc-link {
+      display: inline-flex; align-items: center; gap: 7px;
+      margin-top: 28px;
+      font-family: 'Inter', sans-serif;
+      font-size: 9.5px; font-weight: 600;
+      color: var(--rose-dark); text-decoration: none;
+      letter-spacing: .16em; text-transform: uppercase;
+      transition: gap .35s, color .3s;
+      position: relative;
+    }
+    .svc-link::after {
+      content: '';
+      position: absolute; bottom: -3px; left: 0; width: 100%; height: 1px;
+      background: currentColor; opacity: .35;
+      transform: scaleX(0); transform-origin: left;
+      transition: transform .35s cubic-bezier(.4,0,.2,1);
+    }
+    .svc-link:hover { gap: 11px; color: var(--rose-deep); }
+    .svc-link:hover::after { transform: scaleX(1); }
+
+    /* ── BEFORE / AFTER ────────────────────────────────────── */
+    #antes-despues { background: var(--off-white); }
+
+    .gallery-grid {
+      display: grid; grid-template-columns: repeat(3,1fr); gap: 20px;
+      max-width: 1200px; margin: 0 auto 20px;
+    }
+    .gal-item {
+      background: var(--white); border-radius: var(--r);
+      border: 1px solid var(--border); overflow: hidden;
+      box-shadow: var(--sh-sm); transition: all .4s;
+    }
+    .gal-item:hover { transform: translateY(-7px); box-shadow: var(--sh-md); }
+
+    .gal-row { display: grid; grid-template-columns: 1fr 1fr; height: 240px; }
+    .gal-half { position: relative; overflow: hidden; }
+    .gal-half.before { background: linear-gradient(145deg, #EBE3DB, #D8CFC9); }
+    .gal-half.after  { background: linear-gradient(145deg, #F4EBE5, #E5CFBF); }
+
+    /* Placeholder art inside gallery cells */
+    .gal-art {
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .gal-art svg { opacity: .25; }
+
+    .gal-divider {
+      position: absolute; top: 0; bottom: 0; left: 50%; width: 1px;
+      background: rgba(255,255,255,.6);
+      z-index: 2; pointer-events: none;
+    }
+
+    .gal-tag {
+      position: absolute; bottom: 10px; left: 10px;
+      background: rgba(255,255,255,.92); padding: 4px 11px;
+      border-radius: 20px; font-size: 9px; font-weight: 600;
+      letter-spacing: .13em; text-transform: uppercase; color: var(--mid);
+      backdrop-filter: blur(8px);
+    }
+    .gal-tag.after-tag { background: rgba(156,115,104,.9); color: var(--white); }
+
+    .gal-info { padding: 18px 22px; border-top: 1px solid var(--border); }
+    .gal-info h4 { font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 400; color: var(--dark); margin-bottom: 4px; }
+    .gal-info p  { font-size: 11px; color: var(--light); letter-spacing: .04em; }
+
+    .gallery-footer { text-align: center; padding-top: 40px; }
+    .gallery-footer p { font-size: 11.5px; color: var(--light); margin-bottom: 22px; letter-spacing: .05em; }
+
+    /* ── TRUST / NOSOTROS ──────────────────────────────────── */
+    #confianza { background: var(--dark2); }
+
+    .trust-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 88px;
+      align-items: center; max-width: 1200px; margin: 0 auto;
+    }
+    .trust-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(30px,3.5vw,44px); font-weight: 400;
+      color: var(--white); margin-bottom: 22px; line-height: 1.2;
+    }
+    .trust-title em {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic; font-size: 1.1em; color: var(--rose);
+    }
+    .trust-desc { font-size: 14px; color: rgba(255,255,255,.52); font-weight: 300; line-height: 1.95; margin-bottom: 38px; }
+
+    .benefits { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+    .benefit  { display: flex; align-items: flex-start; gap: 14px; }
+    .bene-check {
+      width: 28px; height: 28px; flex-shrink: 0;
+      background: rgba(196,164,146,.15); border: 1px solid rgba(196,164,146,.25);
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      margin-top: 2px;
+    }
+    .bene-check svg { width: 12px; height: 12px; stroke: var(--rose); fill: none; stroke-width: 2; stroke-linecap: round; }
+    .bene-text strong { display: block; font-size: 13px; font-weight: 600; color: var(--white); margin-bottom: 2px; }
+    .bene-text span   { font-size: 12px; color: rgba(255,255,255,.42); font-weight: 300; }
+
+    /* Trust cards on the right */
+    .trust-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .trust-card {
+      background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08);
+      border-radius: var(--r); padding: 28px 24px; transition: all .35s;
+    }
+    .trust-card:hover { background: rgba(255,255,255,.07); border-color: rgba(196,164,146,.3); transform: translateY(-4px); }
+    .trust-card:first-child { grid-column: 1 / -1; display: flex; gap: 22px; align-items: flex-start; }
+    .tc-icon-wrap {
+      width: 48px; height: 48px; flex-shrink: 0;
+      background: rgba(196,164,146,.12); border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .tc-icon-wrap svg { width: 22px; height: 22px; stroke: var(--rose); fill: none; stroke-width: 1.5; stroke-linecap: round; }
+    .tc-body { flex: 1; }
+    .tc-title { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 400; color: var(--white); margin-bottom: 8px; }
+    .tc-desc  { font-size: 12.5px; color: rgba(255,255,255,.45); font-weight: 300; line-height: 1.75; }
+
+    /* ── TESTIMONIOS ───────────────────────────────────────── */
+    #testimonios { background: var(--cream); }
+
+    .test-grid {
+      display: grid; grid-template-columns: repeat(3,1fr); gap: 20px;
+      max-width: 1200px; margin: 0 auto;
+    }
+    .test-card {
+      background: var(--white); border-radius: var(--r);
+      padding: 38px 30px 30px; border: 1px solid var(--border);
+      position: relative; transition: all .35s;
+    }
+    /* Decorative quote mark */
+    .test-card::before {
+      content: '\201C';
+      font-family: 'Cormorant Garamond', serif; font-size: 90px; font-style: italic;
+      color: var(--blush); position: absolute; top: 6px; left: 24px; line-height: 1;
+      pointer-events: none;
+    }
+    .test-card:hover { transform: translateY(-6px); box-shadow: var(--sh-md); border-color: var(--blush); }
+
+    .stars { display: flex; gap: 3px; margin-bottom: 18px; }
+    .stars span { color: #C9A050; font-size: 12.5px; }
+
+    .test-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic; font-size: 17px; font-weight: 400;
+      color: var(--mid); line-height: 1.75;
+      margin-bottom: 24px; padding-top: 18px;
+    }
+    .test-author { display: flex; align-items: center; gap: 12px; }
+    .avatar {
+      width: 42px; height: 42px; border-radius: 50%; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--blush-light), var(--rose));
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif; font-size: 19px; color: var(--white); font-weight: 500;
+    }
+    .author-info strong { display: block; font-size: 13px; font-weight: 600; color: var(--dark); }
+    .author-info span   { font-size: 11px; color: var(--light); letter-spacing: .04em; }
+
+    /* ── CTA ───────────────────────────────────────────────── */
+    #cta {
+      position: relative; overflow: hidden; text-align: center;
+      padding: 130px 72px;
+      background: var(--dark2);
+    }
+    /* Layered gradient and decorative circles */
+    #cta::before {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(196,164,146,.18) 0%, rgba(135,96,87,.25) 100%);
+      pointer-events: none;
+    }
+    .cta-orb1 {
+      position: absolute; top: -140px; right: -140px;
+      width: 500px; height: 500px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(196,164,146,.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-orb2 {
+      position: absolute; bottom: -120px; left: -120px;
+      width: 380px; height: 380px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(196,164,146,.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-inner { position: relative; z-index: 1; }
+
+    .cta-label { font-size: 10px; font-weight: 600; letter-spacing: .25em; text-transform: uppercase; color: rgba(255,255,255,.5); margin-bottom: 16px; display: block; }
+    .cta-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(36px,5vw,58px); font-weight: 400; color: var(--white);
+      margin-bottom: 18px; line-height: 1.15;
+    }
+    .cta-title em {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic; font-size: 1.1em; color: var(--rose);
+    }
+    .cta-desc { font-size: 15px; color: rgba(255,255,255,.58); font-weight: 300; max-width: 440px; margin: 0 auto 44px; line-height: 1.9; }
+    .cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .cta-divider { width: 40px; height: 1px; background: rgba(255,255,255,.2); margin: 32px auto 24px; }
+    .cta-note { font-size: 11px; color: rgba(255,255,255,.3); letter-spacing: .07em; }
+
+    /* ── FOOTER ────────────────────────────────────────────── */
+    footer { background: var(--dark); padding: 72px 72px 38px; }
+
+    .footer-grid {
+      display: grid; grid-template-columns: 1.7fr 1fr 1fr 1fr; gap: 56px;
+      max-width: 1200px; margin: 0 auto 52px;
+    }
+
+    /* Footer logo — inverted to white */
+    .footer-brand img {
+      height: 34px; width: auto; max-width: 140px;
+      object-fit: contain;
+      display: block;
+      /* Logo transparente sobre fondo oscuro: convierte a blanco */
+      filter: brightness(0) invert(1);
+      opacity: .78;
+      margin-bottom: 16px;
+    }
+    .footer-brand-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px; color: var(--white); margin-bottom: 12px;
+      letter-spacing: .03em;
+    }
+    .footer-brand-desc { font-size: 12px; color: rgba(255,255,255,.38); font-weight: 300; line-height: 1.8; max-width: 220px; }
+
+    .footer-col-title { font-family: 'Playfair Display', serif; font-size: 14px; font-weight: 400; color: var(--white); margin-bottom: 20px; }
+    .f-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .f-links a { text-decoration: none; font-size: 12px; color: rgba(255,255,255,.38); font-weight: 300; transition: color .3s; letter-spacing: .03em; }
+    .f-links a:hover { color: var(--rose); }
+
+    .f-contact-row { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 11px; }
+    .f-contact-row svg { width: 14px; height: 14px; flex-shrink: 0; margin-top: 2px; stroke: var(--rose); fill: none; stroke-width: 1.5; stroke-linecap: round; }
+    .f-contact-row span { font-size: 12px; color: rgba(255,255,255,.38); font-weight: 300; line-height: 1.5; }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.07); padding-top: 28px;
+      display: flex; justify-content: space-between; align-items: center;
+      max-width: 1200px; margin: 0 auto;
+    }
+    .footer-bottom p { font-size: 11px; color: rgba(255,255,255,.22); letter-spacing: .04em; }
+    .f-social { display: flex; gap: 10px; }
+    .soc-btn {
+      width: 34px; height: 34px; border-radius: 50%;
+      background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+      display: flex; align-items: center; justify-content: center;
+      text-decoration: none; transition: all .3s;
+    }
+    .soc-btn svg { width: 14px; height: 14px; stroke: rgba(255,255,255,.5); fill: none; stroke-width: 1.5; stroke-linecap: round; transition: stroke .3s; }
+    .soc-btn:hover { background: var(--rose); border-color: var(--rose); transform: translateY(-2px); }
+    .soc-btn:hover svg { stroke: white; }
+
+    /* ── FADE-UP ANIMATION ─────────────────────────────────── */
+    .fade-up {
+      opacity: 0; transform: translateY(24px);
+      transition: opacity .7s cubic-bezier(.4,0,.2,1), transform .7s cubic-bezier(.4,0,.2,1);
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-up:nth-child(2) { transition-delay: .1s; }
+    .fade-up:nth-child(3) { transition-delay: .2s; }
+    .fade-up:nth-child(4) { transition-delay: .3s; }
+
+    /* ── RESPONSIVE ────────────────────────────────────────── */
+    @media (max-width: 1100px) {
+      nav, nav.scrolled { padding-left: 36px; padding-right: 36px; }
+      #hero { padding: 130px 36px 80px; }
+      section { padding: 88px 36px; }
+      #brand-strip { padding: 18px 36px; }
+      footer { padding: 60px 36px 32px; }
+      .services-grid { grid-template-columns: repeat(2,1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+      .hero-deco-letter { font-size: 320px; }
+    }
+    @media (max-width: 900px) {
+      nav { padding: 18px 24px; }
+      nav.scrolled { padding: 14px 24px; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      /* En móvil: ocultar divisor y subtítulo, logo más compacto */
+      .nav-logo-divider { display: none; }
+      .nav-logo-sub { display: none; }
+      .nav-logo img { height: 40px; }
+      .nav-logo-name { font-size: 16px; }
+      #hero { grid-template-columns: 1fr; padding: 110px 24px 60px; gap: 48px; text-align: center; }
+      .hero-deco-letter { display: none; }
+      .hero-sub { max-width: 100%; }
+      .hero-actions { justify-content: center; }
+      .hero-stats { justify-content: center; }
+      .hero-img-box { height: 380px; }
+      .float-card { left: 0; top: 24px; }
+      .float-card-2 { right: 0; bottom: 80px; }
+      section { padding: 72px 24px; }
+      #brand-strip { padding: 16px 24px; }
+      .strip-inner { gap: 0; justify-content: flex-start; overflow-x: auto; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .test-grid { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: 1fr; gap: 48px; }
+      footer { padding: 44px 24px 28px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+      .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+    }
+    @media (max-width: 600px) {
+      .services-grid { grid-template-columns: 1fr; }
+      .trust-cards { grid-template-columns: 1fr; }
+      .trust-card:first-child { grid-column: auto; flex-direction: column; gap: 14px; }
+      .hero-stats { flex-direction: column; gap: 20px; align-items: center; }
+      .cta-actions { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════ NAV ══════════════════════════════════════════════════ -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <img src="logo-web.png" alt="Dra. Panozo"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='none'">
+    <div class="nav-logo-divider"></div>
+    <div class="nav-brand-text">
+      <span class="nav-logo-name">Dra. Panozo</span>
+      <span class="nav-logo-sub">Medicina Estética</span>
+    </div>
+  </a>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#antes-despues">Resultados</a></li>
+    <li><a href="#confianza">Nosotros</a></li>
+    <li><a href="#testimonios">Testimonios</a></li>
+    <li><a href="#cta" class="nav-cta">Agendar →</a></li>
+  </ul>
+
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ══════════ HERO ═════════════════════════════════════════════════ -->
+<section id="hero">
+  <!-- Decorative large italic letter behind content -->
+  <div class="hero-deco-letter" aria-hidden="true">B</div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="badge-dot"></div>
+      Especialista en medicina estética
+    </div>
+
+    <h1 class="hero-title">
+      Realza tu belleza<br>
+      con resultados<br>
+      <span class="accent">naturales</span>
+    </h1>
+
+    <p class="hero-sub">
+      Tratamientos de armonización facial y estética dental diseñados para resaltar tu versión más auténtica. Resultados precisos, seguros y de alto nivel en Santiago, Chile.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#cta" class="btn btn-dark">
+        Agendar evaluación
+        <svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#servicios" class="btn btn-outline">Ver servicios</a>
+    </div>
+
+    <div class="hero-stats">
+      <div>
+        <span class="stat-num">+800</span>
+        <span class="stat-lbl">Pacientes atendidos</span>
+      </div>
+      <div>
+        <span class="stat-num">5+</span>
+        <span class="stat-lbl">Años de experiencia</span>
+      </div>
+      <div>
+        <span class="stat-num">100%</span>
+        <span class="stat-lbl">Resultados naturales</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-img-col">
+    <div class="hero-img-box">
+      <!-- Replace hero-foto.jpg with a real clinic/doctor photo -->
+      <img src="hero-foto.jpg" alt="Dra. Panozo" onerror="this.style.display='none'">
+      <!-- Artistic placeholder shown when no photo is present -->
+      <div class="hero-img-art" aria-hidden="true">
+        <svg width="340" height="340" viewBox="0 0 200 200" fill="none">
+          <circle cx="100" cy="72" r="44" stroke="white" stroke-width=".8"/>
+          <circle cx="100" cy="72" r="28" stroke="white" stroke-width=".4"/>
+          <ellipse cx="100" cy="68" rx="16" ry="20" stroke="white" stroke-width=".4"/>
+          <path d="M56 136 Q100 166 144 136" stroke="white" stroke-width=".8" fill="none"/>
+          <line x1="100" y1="116" x2="100" y2="160" stroke="white" stroke-width=".4"/>
+          <ellipse cx="100" cy="170" rx="28" ry="8" stroke="white" stroke-width=".4"/>
+          <circle cx="100" cy="100" r="95" stroke="white" stroke-width=".3" stroke-dasharray="3 8"/>
+        </svg>
+      </div>
+      <div class="hero-img-overlay">
+        <div class="hero-img-card">
+          <strong>Dra. Panozo</strong>
+          <span>Armonización facial &nbsp;·&nbsp; Estética dental &nbsp;·&nbsp; Santiago</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating card 1 — top left -->
+    <div class="float-card">
+      <div class="float-icon">
+        <!-- Star/sparkle icon -->
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+      </div>
+      <div>
+        <b>Evaluación gratuita</b>
+        <small>Primera consulta sin costo</small>
+      </div>
+    </div>
+
+    <!-- Floating card 2 — bottom right -->
+    <div class="float-card-2">
+      <div class="fc2-dot"></div>
+      <div>
+        <b>Agenda disponible</b>
+        <span>Reserva en minutos</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ BRAND STRIP ══════════════════════════════════════════ -->
+<div id="brand-strip">
+  <div class="strip-inner">
+    <div class="strip-item">
+      <span>Santiago, Chile</span>
+    </div>
+    <div class="strip-sep"></div>
+    <div class="strip-item">
+      <span>Medicina Estética</span>
+    </div>
+    <div class="strip-sep"></div>
+    <div class="strip-item">
+      <span>Armonización Facial</span>
+    </div>
+    <div class="strip-sep"></div>
+    <div class="strip-item">
+      <span>+800 Pacientes Atendidos</span>
+    </div>
+    <div class="strip-sep"></div>
+    <div class="strip-item">
+      <span>Odontología Estética</span>
+    </div>
+    <div class="strip-sep"></div>
+    <div class="strip-item">
+      <span>Resultados Naturales</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ SERVICIOS ════════════════════════════════════════════ -->
+<section id="servicios">
+  <div class="sec-header">
+    <span class="label">Tratamientos</span>
+    <h2 class="sec-title">Servicios <em>especializados</em></h2>
+    <div class="divider"></div>
+    <p class="sec-desc">Cada tratamiento es diseñado a medida para resaltar tus rasgos naturales con técnicas de última generación.</p>
+  </div>
+
+  <div class="services-grid">
+    <!-- 01 Botox -->
+    <div class="service-card fade-up" data-num="01">
+      <div class="svc-icon-wrap">
+        <!-- Syringe / needle icon -->
+        <svg viewBox="0 0 24 24"><line x1="20" y1="4" x2="4" y2="20"/><polyline points="16 4 20 4 20 8"/><line x1="2" y1="22" x2="8" y2="16"/><line x1="10" y1="10" x2="14" y2="14"/></svg>
+      </div>
+      <h3 class="svc-name">Botox</h3>
+      <p class="svc-desc">Suaviza líneas de expresión y arrugas con técnica ultra precisa. Resultados naturales desde la primera sesión, sin apariencia rígida.</p>
+      <a href="#cta" class="svc-link">Consultar →</a>
+    </div>
+
+    <!-- 02 Ácido Hialurónico -->
+    <div class="service-card fade-up" data-num="02">
+      <div class="svc-icon-wrap">
+        <!-- Droplet icon -->
+        <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+      </div>
+      <h3 class="svc-name">Ácido Hialurónico</h3>
+      <p class="svc-desc">Relleno facial para restaurar volumen, definir contornos y rejuvenecer con resultados de larga duración y aspecto completamente natural.</p>
+      <a href="#cta" class="svc-link">Consultar →</a>
+    </div>
+
+    <!-- 03 Perfilado Labial -->
+    <div class="service-card fade-up" data-num="03">
+      <div class="svc-icon-wrap">
+        <!-- Lips icon -->
+        <svg viewBox="0 0 24 24"><path d="M4 11.5 C6 8 10 8 12 10.5 C14 8 18 8 20 11.5 C20 16.5 16 19.5 12 18 C8 19.5 4 16.5 4 11.5z"/><path d="M8.5 11.5 C10 10 12 10.5 12 10.5 C12 10.5 14 10 15.5 11.5"/></svg>
+      </div>
+      <h3 class="svc-name">Perfilado Labial</h3>
+      <p class="svc-desc">Define y da volumen a tus labios de manera armónica, respetando las proporciones perfectas de tu rostro. Sin resultados exagerados.</p>
+      <a href="#cta" class="svc-link">Consultar →</a>
+    </div>
+
+    <!-- 04 Blanqueamiento -->
+    <div class="service-card fade-up" data-num="04">
+      <div class="svc-icon-wrap">
+        <!-- Tooth icon -->
+        <svg viewBox="0 0 24 24"><path d="M8 3C5 3 4 6 4 9c0 3 1.5 5 2.5 10 .5 2.5 1.5 2.5 2 0C9 17 9 16 12 16s3 1 3.5 3c.5 2.5 1.5 2.5 2 0C18.5 14 20 12 20 9c0-3-1-6-4-6-2 0-2.5 1.5-4 1.5S10 3 8 3z"/></svg>
+      </div>
+      <h3 class="svc-name">Blanqueamiento Dental</h3>
+      <p class="svc-desc">Estética dental profesional para una sonrisa brillante que complemente tu armonía facial. Resultado visible e inmediato desde la primera sesión.</p>
+      <a href="#cta" class="svc-link">Consultar →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ANTES / DESPUÉS ══════════════════════════════════════ -->
+<section id="antes-despues">
+  <div class="sec-header">
+    <span class="label">Resultados reales</span>
+    <h2 class="sec-title">Transformaciones que <em>hablan solas</em></h2>
+    <div class="divider"></div>
+    <p class="sec-desc">Resultados naturales y armónicos en cada tratamiento. La belleza que ya tenías, potenciada.</p>
+  </div>
+
+  <div class="gallery-grid">
+    <!-- Card 1 -->
+    <div class="gal-item fade-up">
+      <div class="gal-row">
+        <div class="gal-half before">
+          <div class="gal-art" aria-hidden="true">
+            <svg width="80" height="100" viewBox="0 0 80 100" fill="none">
+              <ellipse cx="40" cy="36" rx="22" ry="26" stroke="#9C8880" stroke-width=".8"/>
+              <path d="M18 72 Q40 84 62 72" stroke="#9C8880" stroke-width=".8" fill="none"/>
+            </svg>
+          </div>
+          <span class="gal-tag">Antes</span>
+        </div>
+        <div class="gal-half after">
+          <div class="gal-art" aria-hidden="true">
+            <svg width="80" height="100" viewBox="0 0 80 100" fill="none">
+              <ellipse cx="40" cy="36" rx="22" ry="26" stroke="#C4A492" stroke-width=".8"/>
+              <path d="M18 72 Q40 84 62 72" stroke="#C4A492" stroke-width=".8" fill="none"/>
+            </svg>
+          </div>
+          <span class="gal-tag after-tag">Después</span>
+        </div>
+      </div>
+      <div class="gal-info">
+        <h4>Armonización Facial</h4>
+        <p>Ácido hialurónico &nbsp;·&nbsp; 1 sesión</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="gal-item fade-up">
+      <div class="gal-row">
+        <div class="gal-half before">
+          <div class="gal-art" aria-hidden="true">
+            <svg width="80" height="100" viewBox="0 0 80 100" fill="none">
+              <path d="M20 56 C26 44 34 44 40 50 C46 44 54 44 60 56 C60 70 50 78 40 76 C30 78 20 70 20 56z" stroke="#9C8880" stroke-width=".8" fill="none"/>
+            </svg>
+          </div>
+          <span class="gal-tag">Antes</span>
+        </div>
+        <div class="gal-half after">
+          <div class="gal-art" aria-hidden="true">
+            <svg width="80" height="100" viewBox="0 0 80 100" fill="none">
+              <path d="M20 56 C26 44 34 44 40 50 C46 44 54 44 60 56 C60 70 50 78 40 76 C30 78 20 70 20 56z" stroke="#C4A492" stroke-width=".8" fill="none"/>
+            </svg>
+          </div>
+          <span class="gal-tag after-tag">Después</span>
+        </div>
+      </div>
+      <div class="gal-info">
+        <h4>Perfilado Labial</h4>
+        <p>Relleno labial &nbsp;·&nbsp; 1 sesión</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="gal-item fade-up">
+      <div class="gal-row">
+        <div class="gal-half before">
+          <div class="gal-art" aria-hidden="true">
+            <svg width="80" height="100" viewBox="0 0 80 100" fill="none">
+              <ellipse cx="40" cy="36" rx="22" ry="26" stroke="#9C8880" stroke-width=".8"/>
+              <line x1="26" y1="30" x2="34" y2="28" stroke="#9C8880" stroke-width=".6"/>
+              <line x1="46" y1="28" x2="54" y2="30" stroke="#9C8880" stroke-width=".6"/>
+            </svg>
+          </div>
+          <span class="gal-tag">Antes</span>
+        </div>
+        <div class="gal-half after">
+          <div class="gal-art" aria-hidden="true">
+            <svg width="80" height="100" viewBox="0 0 80 100" fill="none">
+              <ellipse cx="40" cy="36" rx="22" ry="26" stroke="#C4A492" stroke-width=".8"/>
+              <line x1="26" y1="30" x2="34" y2="28" stroke="#C4A492" stroke-width=".6"/>
+              <line x1="46" y1="28" x2="54" y2="30" stroke="#C4A492" stroke-width=".6"/>
+            </svg>
+          </div>
+          <span class="gal-tag after-tag">Después</span>
+        </div>
+      </div>
+      <div class="gal-info">
+        <h4>Botox Preventivo</h4>
+        <p>Tratamiento completo &nbsp;·&nbsp; 1 sesión</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="gallery-footer">
+    <p>Agrega fotos reales de pacientes para mayor impacto &nbsp;·&nbsp; Resultados pueden variar</p>
+    <a href="#cta" class="btn btn-dark">Ver más resultados en Instagram</a>
+  </div>
+</section>
+
+<!-- ══════════ CONFIANZA ════════════════════════════════════════════ -->
+<section id="confianza">
+  <div class="trust-grid">
+    <!-- Left: text + benefits -->
+    <div>
+      <span class="label" style="color:var(--rose);">Por qué elegirnos</span>
+      <h2 class="trust-title">
+        Ciencia y arte al<br>
+        servicio de tu<br>
+        <em>belleza natural</em>
+      </h2>
+      <p class="trust-desc">
+        Con formación especializada y una mirada artística, cada tratamiento es un diseño personalizado. No seguimos protocolos genéricos: analizamos tus rasgos, escuchamos tus objetivos y creamos un plan único para ti.
+      </p>
+      <ul class="benefits">
+        <li class="benefit">
+          <div class="bene-check">
+            <svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg>
+          </div>
+          <div class="bene-text">
+            <strong>Resultados 100% naturales</strong>
+            <span>Técnicas precisas que realzan sin exagerar ningún rasgo</span>
+          </div>
+        </li>
+        <li class="benefit">
+          <div class="bene-check">
+            <svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg>
+          </div>
+          <div class="bene-text">
+            <strong>Atención totalmente personalizada</strong>
+            <span>Cada paciente recibe un plan diseñado solo para ella o él</span>
+          </div>
+        </li>
+        <li class="benefit">
+          <div class="bene-check">
+            <svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg>
+          </div>
+          <div class="bene-text">
+            <strong>Máxima seguridad garantizada</strong>
+            <span>Productos certificados y protocolos de última generación</span>
+          </div>
+        </li>
+        <li class="benefit">
+          <div class="bene-check">
+            <svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg>
+          </div>
+          <div class="bene-text">
+            <strong>Seguimiento post-tratamiento</strong>
+            <span>Acompañamiento continuo para asegurar resultados óptimos</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Right: credential cards -->
+    <div class="trust-cards">
+      <div class="trust-card">
+        <div class="tc-icon-wrap">
+          <!-- Medal icon -->
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="14" r="6"/><path d="M9 2h6l2 4-5 3-5-3z"/><line x1="12" y1="8" x2="12" y2="10"/></svg>
+        </div>
+        <div class="tc-body">
+          <div class="tc-title">Formación de Excelencia</div>
+          <p class="tc-desc">Certificada en armonización facial y odontología estética con perfeccionamiento continuo en técnicas de vanguardia internacional.</p>
+        </div>
+      </div>
+      <div class="trust-card">
+        <div class="tc-icon-wrap">
+          <!-- Microscope icon -->
+          <svg viewBox="0 0 24 24"><line x1="6" y1="22" x2="18" y2="22"/><line x1="12" y1="22" x2="12" y2="14"/><path d="M9 6 A3 3 0 1 1 15 6"/><line x1="12" y1="9" x2="12" y2="14"/></svg>
+        </div>
+        <div class="tc-body">
+          <div class="tc-title">Tecnología Avanzada</div>
+          <p class="tc-desc">Equipos de última generación y productos de primera línea para la mejor experiencia y resultados duraderos.</p>
+        </div>
+      </div>
+      <div class="trust-card">
+        <div class="tc-icon-wrap">
+          <!-- Diamond icon -->
+          <svg viewBox="0 0 24 24"><polygon points="12 2 2 9 12 22 22 9"/><line x1="2" y1="9" x2="22" y2="9"/></svg>
+        </div>
+        <div class="tc-body">
+          <div class="tc-title">Experiencia Premium</div>
+          <p class="tc-desc">Un ambiente clínico exclusivo diseñado para tu comodidad total, con un trato cercano y de primer nivel en cada visita.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ TESTIMONIOS ══════════════════════════════════════════ -->
+<section id="testimonios">
+  <div class="sec-header">
+    <span class="label">Testimonios</span>
+    <h2 class="sec-title">Lo que dicen<br><em>nuestras pacientes</em></h2>
+    <div class="divider"></div>
+  </div>
+
+  <div class="test-grid">
+    <div class="test-card fade-up">
+      <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="test-text">"Quedé completamente fascinada con los resultados. La Dra. Panozo tiene una técnica increíblemente precisa y lo más importante: se ven absolutamente naturales. Todos me preguntan qué hice, pero nadie nota que fue algo estético."</p>
+      <div class="test-author">
+        <div class="avatar">M</div>
+        <div class="author-info">
+          <strong>María José T.</strong>
+          <span>Armonización facial &nbsp;·&nbsp; Santiago</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="test-card fade-up">
+      <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="test-text">"Tenía mucho miedo de los rellenos labiales, pero la Dra. Panozo me explicó todo con paciencia y el resultado superó todas mis expectativas. Mis labios se ven naturales, proporcionados y exactamente como los quería."</p>
+      <div class="test-author">
+        <div class="avatar">C</div>
+        <div class="author-info">
+          <strong>Catalina R.</strong>
+          <span>Perfilado labial &nbsp;·&nbsp; Providencia</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="test-card fade-up">
+      <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="test-text">"El blanqueamiento dental cambió mi sonrisa por completo. Sumado al botox, me siento renovada. La clínica es preciosa y el trato es de primer nivel. La recomiendo sin dudarlo, es la mejor decisión que tomé."</p>
+      <div class="test-author">
+        <div class="avatar">V</div>
+        <div class="author-info">
+          <strong>Valentina M.</strong>
+          <span>Botox + blanqueamiento &nbsp;·&nbsp; Las Condes</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CTA ═══════════════════════════════════════════════════ -->
+<section id="cta">
+  <div class="cta-orb1" aria-hidden="true"></div>
+  <div class="cta-orb2" aria-hidden="true"></div>
+  <div class="cta-inner">
+    <span class="cta-label">Primera consulta sin costo</span>
+    <h2 class="cta-title">
+      Agenda tu evaluación<br>
+      <em>hoy mismo</em>
+    </h2>
+    <p class="cta-desc">
+      Da el primer paso hacia la mejor versión de ti. Una evaluación sin compromiso, con resultados que duran.
+    </p>
+    <div class="cta-actions">
+      <a href="https://wa.me/56912345678?text=Hola%20Dra.%20Panozo%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n" class="btn btn-white" target="_blank">
+        💬 &nbsp;Agendar por WhatsApp
+      </a>
+      <a href="https://www.instagram.com/" class="btn btn-ghost-white" target="_blank">
+        📷 &nbsp;Ver resultados en Instagram
+      </a>
+    </div>
+    <div class="cta-divider"></div>
+    <p class="cta-note">Atención en Santiago &nbsp;·&nbsp; Lunes a Viernes 9:00 – 19:00 hrs</p>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ════════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="logo-web.png" alt="Dra. Panozo"
+           onload="this.nextElementSibling.style.display='none'"
+           onerror="this.style.display='none'">
+      <div class="footer-brand-name">Dra. Panozo</div>
+      <p class="footer-brand-desc">Especialista en armonización facial y estética dental. Resultados naturales y de alto nivel en Santiago, Chile.</p>
+    </div>
+
+    <div>
+      <div class="footer-col-title">Servicios</div>
+      <ul class="f-links">
+        <li><a href="#servicios">Botox</a></li>
+        <li><a href="#servicios">Ácido Hialurónico</a></li>
+        <li><a href="#servicios">Perfilado Labial</a></li>
+        <li><a href="#servicios">Blanqueamiento Dental</a></li>
+        <li><a href="#servicios">Armonización Facial</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="footer-col-title">Navegación</div>
+      <ul class="f-links">
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#antes-despues">Resultados</a></li>
+        <li><a href="#confianza">Nosotros</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="footer-col-title">Contacto</div>
+      <div class="f-contact-row">
+        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Santiago, Chile</span>
+      </div>
+      <div class="f-contact-row">
+        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.59 1.25h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.06 6.06l.89-.89a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7 2 2 0 0 1 1.72 2.03z"/></svg>
+        <span>+56 9 XXXX XXXX</span>
+      </div>
+      <div class="f-contact-row">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>contacto@drapanozo.cl</span>
+      </div>
+      <div class="f-contact-row">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span>Lunes – Viernes: 9:00 – 19:00</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Dra. Panozo &nbsp;·&nbsp; Todos los derechos reservados</p>
+    <div class="f-social">
+      <!-- Instagram -->
+      <a href="#" class="soc-btn" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+      <!-- WhatsApp -->
+      <a href="https://wa.me/56912345678" class="soc-btn" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      </a>
+      <!-- Facebook -->
+      <a href="#" class="soc-btn" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════ SCRIPTS ═══════════════════════════════════════════════ -->
+<script>
+  // Navbar scroll effect
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+  }, { passive: true });
+
+  // Fade-up on scroll (IntersectionObserver)
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+
+  // Mobile menu toggle
+  function toggleMenu() {
+    const links = document.getElementById('navLinks');
+    const isOpen = links.getAttribute('data-open') === '1';
+    if (isOpen) {
+      links.removeAttribute('style');
+      links.removeAttribute('data-open');
+    } else {
+      Object.assign(links.style, {
+        display: 'flex', flexDirection: 'column',
+        position: 'fixed', top: '62px', left: '0', right: '0',
+        background: 'rgba(253,250,247,.98)', backdropFilter: 'blur(28px)',
+        padding: '24px 28px 30px', gap: '20px',
+        borderBottom: '1px solid #EBE4DC',
+        boxShadow: '0 20px 48px rgba(0,0,0,.07)', zIndex: '999'
+      });
+      links.setAttribute('data-open', '1');
+    }
+  }
+
+  // Close mobile menu on link click
+  document.querySelectorAll('#navLinks a').forEach(a => {
+    a.addEventListener('click', () => {
+      const links = document.getElementById('navLinks');
+      links.removeAttribute('style');
+      links.removeAttribute('data-open');
+    });
+  });
+</script>
+
+</body>
+</html>
